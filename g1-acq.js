@@ -47,7 +47,7 @@
   // README/crhywun: 公开记录报价 ₺1,989.99/月（20TB）、₺2,949.99/月（30TB）
   var SKU_MAP = {
     "g1.ios.20tb.m.v2": "g1.ios.20tb.m",
-    "g1.ios.30tb.ai.pro.m": "g1.ios.30tb.m"
+    "g1.ios.30tb.ai.pro.m": "com.google.one.30tb.m"
   };
   var FALLBACK = {};
 

@@ -48,7 +48,7 @@ test("rewrites the three tiers on /ai and leaves other tokens", () => {
   const { payload } = run("g1-acq.js", { body });
   assert.match(payload.body, new RegExp("plan " + TARGET + " end"));
   assert.match(payload.body, /g1\.ios\.20tb\.m/);
-  assert.match(payload.body, /g1\.ios\.30tb\.m/);
+  assert.match(payload.body, /com\.google\.one\.30tb\.m/);
   assert.match(payload.body, /g1\.ios\.12tb\.fixture/);
   assert.match(payload.body, new RegExp(TWENTY + "\\.extra"));
   assert.doesNotMatch(payload.body, /g1\.ios\.2tb\.fixture_monthly/);
@@ -59,7 +59,7 @@ test("20TB rewrites to the 1-yuan Pro id; 30TB stays on the 12-month free id", (
   const { payload } = run("g1-acq.js", { body });
   assert.equal(
     payload.body,
-    "g1.ios.20tb.m g1.20tb.3months_ip_75p.acq g1.ios.30tb.m g1.ai.ultra.3months_ip_90p.acq"
+    "g1.ios.20tb.m g1.20tb.3months_ip_75p.acq com.google.one.30tb.m g1.ai.ultra.3months_ip_90p.acq"
   );
 });
 
